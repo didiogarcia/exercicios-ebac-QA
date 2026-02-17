@@ -1,0 +1,19 @@
+Funcionalidade: Configurar produto
+  Como cliente da EBAC-SHOP
+  Quero configurar meu produto de acordo com meu tamanho e gosto
+  Para depois inseri-lo no carrinho
+
+  Contexto:
+    Dado que estou na página de configuração de produtos
+
+  Cenário: Configuração válida de produto
+    Quando seleciono uma cor, um tamanho e uma quantidade válida (até 10)
+    Então o produto deve ser configurado corretamente
+
+  Cenário: Campos obrigatórios não preenchidos
+    Quando tento prosseguir sem selecionar cor, tamanho ou quantidade
+    Então o sistema deve indicar que todas as seleções são obrigatórias
+
+  Cenário: Limpar configuração
+    Quando clico no botão "limpar"
+    Então o sistema deve voltar ao estado inicial

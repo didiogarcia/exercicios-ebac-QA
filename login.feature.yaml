@@ -1,0 +1,16 @@
+Funcionalidade: Login na plataforma
+  Como cliente da EBAC-SHOP
+  Quero fazer login
+  Para visualizar meus pedidos
+
+  Contexto:
+    Dado que estou na página de login
+
+  Cenário: Login com dados válidos
+    Quando insiro um usuário e senha válidos e confirmo o acesso
+    Então devo ser direcionado para a página de checkout
+
+  Cenário: Login com dados inválidos
+    Quando tento acessar com usuário ou senha inválidos
+    Então deve ser exibida a mensagem "Usuário ou senha inválidos"
+
